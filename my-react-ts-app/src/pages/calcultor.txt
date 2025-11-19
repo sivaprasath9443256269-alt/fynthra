@@ -1,0 +1,37 @@
+Lumpsum / CAGR Calculator
+
+Description:
+Calculate the future value (FV) of a lumpsum investment and the compound annual growth rate (CAGR).
+
+Inputs:
+- Present value (PV)
+- Annual rate (%)
+- Years (n)
+
+Formulas:
+- FV = PV * (1 + r)^n
+  where r = rate / 100
+- CAGR = (FV / PV)^(1/n) - 1
+
+Notes:
+- PV must be > 0. If PV = 0, FV = 0 and CAGR is undefined.
+
+
+SIP Future Value Calculator
+
+Description:
+Calculate the future value of a monthly SIP (systematic investment plan) given a monthly contribution, expected annual return and tenure.
+
+Inputs:
+- Monthly contribution (PMT)
+- Annual rate (%)
+- Years (n)
+
+Formulas:
+- Periodic rate r = annualRate/100/12
+- Number of periods N = years * 12
+- FV = PMT * [ (1 + r)^N - 1 ] / r * (1 + r)
+
+Notes:
+- Assumes contributions occur at the start of each period (annuity due). To compute end-of-period contributions (ordinary annuity), remove the final * (1+r) factor.
+- For r = 0, FV = PMT * N

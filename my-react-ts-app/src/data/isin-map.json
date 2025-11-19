@@ -1,0 +1,6 @@
+[
+  { "symbol": "RELIANCE.NS", "isin": "INE002A01018", "exchange": "NSE" },
+  { "symbol": "TCS.NS", "isin": "INE467B01029", "exchange": "NSE" },
+  { "symbol": "AXISLT", "isin": "INF060K01LZ6", "exchange": "MF" },
+  { "symbol": "GOLD", "isin": "XC000A1", "exchange": "MCX" }
+]
